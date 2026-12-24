@@ -141,7 +141,7 @@ xargs -P "$(nproc)" -L 1 "$0" _run < "$JOBS"
 rm -f "$JOBS"
 
 echo
-printf "  %-12s %-16s %4s %4s %4s %7s\n" opponent arena won drawn lost points
+printf "  %-16s %-12s %4s %4s %4s %7s\n" opponent arena won drawn lost points
 total=0
 for opp in $OPPONENTS; do
    for map in arenas/*.map; do
@@ -157,7 +157,7 @@ for opp in $OPPONENTS; do
          done
       done
       p=$((3 * w + d)); total=$((total + p))
-      printf "  %-12s %-16s %4d %4d %4d %7d\n" "$opp" "$(basename "$map" .map)" $w $d $l $p
+      printf "  %-16s %-12s %4d %4d %4d %7d\n" "$opp" "$(basename "$map" .map)" $w $d $l $p
    done
 done
 echo "  total points: $total   (win 3, draw 1, loss 0)"

@@ -85,14 +85,16 @@ The midline is the middle of the arena (`Map().MidX()`). Boxes are 20 cm tall: t
 # Work Space Structure
 The `ex4_ws` Repository - https://github.com/OmriPer/ex4_ws
 - **`teams/my_team/`**: your team. All the `.cpp` files in this folder are built into your team.
-- **`teams/rushers/`, `teams/guards/`**: two staff teams to play against (read them, copy from them).
+- **`teams/rushers/`, `teams/guards/`**: two simple teams to play against (read them, copy from them).
+- **`teams/blockers/`, `all_attack/`, `nest_raiders/`, `carrier_chasers/`, `three_guards/`, `flag_runner/`, `search_party/`**: the seven teams of Tutorial 10. Part of your grade is to beat them.
+- **`teams/common/`**: the helpers of Tutorials 9 and 10 (`DriveTo()`, `GoTo()`, `SeeRobots()`, ...). To use them, `#include "base_robot.hpp"` and derive your class from `CBaseRobot`. To change one, copy the file into `teams/my_team/` and change it there.
 - **`ctf/`**: the robot's interface, the map and the grid.
 - **`loop_functions/`**: the referee.
 - **`arenas/`**: the arenas.
 - **`check.sh`**: plays matches.
 
-Every folder in `teams/` is a team: to try a new idea against your current team, copy `teams/my_team` to `teams/my_team_v2`, and play one against the other. \
-You only need to write code under `teams/my_team/`. **Don't modify** `ctf/`, `loop_functions/` or `check.sh`. The tournament uses its own copies.
+Every folder in `teams/` (except `common/`) is a team: to try a new idea against your current team, copy `teams/my_team` to `teams/my_team_v2`, and play one against the other. \
+You only need to write code under `teams/my_team/`. **Don't modify** `ctf/`, `loop_functions/`, `teams/common/` or `check.sh`. The tournament uses its own copies.
 
 # Self Test
 Compile:
@@ -103,12 +105,6 @@ Play my_team against every other team in `teams/`, on every arena, 3 seeds, from
 ```sh
 ./check.sh
 SEEDS=10 ./check.sh
-```
-To play against a team of Tutorial 10, copy it here together with the tutorial's helper files, and compile again. `./check.sh` then plays against it too:
-```sh
-mkdir teams/flag_runner
-cp <tutorial10>/teams/flag_runner/* <tutorial10>/teams/common/*.hpp teams/flag_runner/
-./compile_ws.sh
 ```
 Watch one match in the ARGoS window, or play it without the window and print what happened:
 ```sh
@@ -138,7 +134,7 @@ The presentations are in the last tutorial, on **13.01.27**. Every team presents
 | Tournament score | 20% |
 | Beats the teams of Tutorial 10 | 20% |
 
-**Beats the teams of Tutorial 10:** your team plays each of its seven teams (`blockers`, `all_attack`, `nest_raiders`, `carrier_chasers`, `three_guards`, `flag_runner`, `search_party`), from both sides, on arenas you have not seen. You beat a team if you win at least 6 of every 10 matches against it; a draw is not a win. The grade is the part of the seven that you beat. You may build on the code of the tutorial, but a tutorial team that you hand in unchanged gets 0 in this part.
+**Beats the teams of Tutorial 10:** your team plays each of its seven teams (they are in `teams/`), from both sides, on arenas you have not seen. You beat a team if you win at least 6 of every 10 matches against it; a draw is not a win. The grade is the part of the seven that you beat. You may build on the code of the tutorial, but a tutorial team that you hand in unchanged gets 0 in this part.
 
 # Rules
 1. Make sure your code is tidy and well-documented.
@@ -146,6 +142,9 @@ The presentations are in the last tutorial, on **13.01.27**. Every team presents
 3. Name any source you used in a README file.
 
 # Files to submit
-1. Your `teams/my_team` folder (*zipped*).
-2. A README file with your team ID and the IDs of both students, and a list of any external source you used.
-3. **Do not submit any executable files, or any files that can be regenerated** (for example the `build/` directory).
+One `.zip` file per team, with:
+1. Your `teams/my_team` folder.
+2. Your presentation, as a PDF or PowerPoint file (if you made it in Google Slides, download it as one of these).
+3. A README file with your team ID and the IDs of both students, and a list of any external source you used.
+
+**Do not submit any executable files, or any files that can be regenerated** (for example the `build/` directory).
