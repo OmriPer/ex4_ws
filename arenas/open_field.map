@@ -1,0 +1,10 @@
+# Capture the flag: few obstacles - mostly a race. Point-symmetric.
+arena -2 -1.2 4 2.4
+nest  blue -1.7 0
+nest  red   1.7 0
+spawn blue -1.2 0
+spawn red   1.2 0
+box -0.7  0.5 0.3 0.3
+box  0.7 -0.5 0.3 0.3
+box -0.7 -0.5 0.3 0.3
+box  0.7  0.5 0.3 0.3

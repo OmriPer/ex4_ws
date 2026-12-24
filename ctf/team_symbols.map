@@ -1,0 +1,7 @@
+/* Exercise 4 - linker version script for a team library. Don't modify.
+   A team's library keeps all its symbols to itself, except ARGoS's factory (where the team
+   registers): so two teams can use the same class names without clashing. */
+{
+  global: *CFactory*;
+  local: *;
+};

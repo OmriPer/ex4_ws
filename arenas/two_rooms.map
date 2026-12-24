@@ -1,0 +1,20 @@
+# Capture the flag: the standard arena. 4 m x 2.4 m, point-symmetric (turn it 180 degrees
+# around the centre and blue and red swap), so both sides are equally hard.
+arena -2 -1.2 4 2.4
+nest  blue -1.7 0
+nest  red   1.7 0
+spawn blue -1.2 0
+spawn red   1.2 0
+# shelves above and below each nest
+box -1.5  0.7  0.6 0.06
+box -1.5 -0.7  0.6 0.06
+box  1.5 -0.7  0.6 0.06
+box  1.5  0.7  0.6 0.06
+# a wall in front of each nest, and a short one further out
+box -0.9  0.25 0.06 0.5
+box  0.9 -0.25 0.06 0.5
+box -0.6 -0.6  0.4 0.06
+box  0.6  0.6  0.4 0.06
+# the centre: two walls, three ways through
+box  0  0.45 0.06 0.5
+box  0 -0.45 0.06 0.5
