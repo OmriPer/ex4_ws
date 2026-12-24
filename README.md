@@ -125,7 +125,7 @@ Every team plays every other team, on different arenas, with different seeds, an
 So don't tune your team to one arena or to one seed: play on arenas of your own, and with many seeds.
 
 # The presentation
-The presentations are in the last tutorial, on **13.01.27**. Every team presents for **5 to 10 minutes**, in the order of the team IDs. Show two things:
+The presentations are in the last tutorial, on **13.01.27**. Every team presents for **5 minutes**, in the order of the team IDs. Show two things:
 - **Your idea:** what your team does, and why it should win.
 - **Your process:** how you got there, step by step. For every step: what you saw go wrong, what you changed, and how many matches you won before and after. Changes that didn't help count too.
 
